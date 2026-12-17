@@ -4,7 +4,20 @@
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=750&lines=Application+Support+Professional+at+CGI;Cloud+%26+DevOps+Engineering+Enthusiast;AWS+%7C+Terraform+%7C+Kubernetes;CI%2FCD+%7C+GitOps+%7C+Automation;Building+Practical+Cloud-Native+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=19\&duration=2500\&pause=900\&color=00D4FF\&center=true\&vCenter=true\&width=750\&lines=Application+Support+Professional+at+CGI;Cloud+%26+DevOps+Engineering+Enthusiast;AWS+%7C+Terraform+%7C+Kubernetes;CI%2FCD+%7C+GitOps+%7C+Automation;Building+Practical+Cloud-Native+Projects)" alt="Animated introduction" />
 
-\<p>   \<a href="[https://github.com/gmalo1998](https://github.com/gmalo1998)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://youtube.com/@TechLabWithGanesh](https://youtube.com/@TechLabWithGanesh)">     \<img src="[https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0033?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0033?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a>   \<a href="mailto\:malo.ganesh98\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-00A896?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-00A896?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+\<p>
+\<a href="[https://github.com/gmalo1998](https://github.com/gmalo1998)">
+\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://youtube.com/@TechLabWithGanesh](https://youtube.com/@TechLabWithGanesh)">
+\<img src="[https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0033?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0033?style=for-the-badge\&logo=youtube\&logoColor=white)" />
+\</a>
+\<a href="mailto\:malo.ganesh98\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact%20Me-00A896?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-00A896?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\<a href="[https://gmalo1998.github.io/My_Portfolio/](https://gmalo1998.github.io/My_Portfolio/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-7B2FF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+\</p>
 
 \<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D4FF,50:7B2FF7,100\:F72585](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:00D4FF,50:7B2FF7,100\:F72585)" width="85%" />
 
@@ -34,7 +47,7 @@ My focus is on connecting application reliability and operational experience wit
 
 Working in an application support environment supporting critical application operations and reliability.
 
-**Key responsibilities and exposure:**
+**Key Responsibilities and Exposure**
 
 - Monitoring application health and production environments.
 - Investigating and troubleshooting application incidents.
@@ -62,9 +75,9 @@ Building hands-on experience through practical cloud-native projects and impleme
 
 \<div align="center">
 
-\<img src="[https://img.shields.io/badge/🏅%20BRONZE%20AWARD-OPEN%20SOURCE%20CONTRIBUTOR-CD7F32?style=for-the-badge&labelColor=302010](https://img.shields.io/badge/🏅%20BRONZE%20AWARD-OPEN%20SOURCE%20CONTRIBUTOR-CD7F32?style=for-the-badge\&labelColor=302010)" />
+\<img src="[https://img.shields.io/badge/BRONZE%20AWARD-OPEN%20SOURCE%20CONTRIBUTOR-CD7F32?style=for-the-badge&labelColor=302010](https://img.shields.io/badge/BRONZE%20AWARD-OPEN%20SOURCE%20CONTRIBUTOR-CD7F32?style=for-the-badge\&labelColor=302010)" />
 
-### Bronze Award — Open Source Contributor
+### 🥉 Bronze Award — Open Source Contributor
 
 Recognized for contributing to the open-source community.
 
@@ -74,9 +87,7 @@ Recognized for contributing to the open-source community.
 
 ### ☁️ Cloud & Infrastructure
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,terraform,linux,ubuntu](https://skillicons.dev/icons?i=aws,terraform,linux,ubuntu)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=aws,terraform,linux,ubuntu](https://skillicons.dev/icons?i=aws,terraform,linux,ubuntu)" /> \</p>
 
 ### 🐳 Containerization & Orchestration
 
@@ -97,17 +108,17 @@ Recognized for contributing to the open-source community.
 
 ### 💻 Scripting & Configuration
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,bash,yaml,json](https://skillicons.dev/icons?i=python,bash,yaml,json)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=python,bash,yaml,json](https://skillicons.dev/icons?i=python,bash,yaml,json)" /> \</p>
 
 ## 🚀 Featured Project
 
 ### ☸️ Spotify Clone — AWS EKS & GitOps Platform
 
-\<a href="[https://github.com/gmalo1998/Spotify-App-AI-Log-Analyzer](https://github.com/gmalo1998/Spotify-App-AI-Log-Analyzer)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=gmalo1998&repo=Spotify-App-AI-Log-Analyzer&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=gmalo1998\&repo=Spotify-App-AI-Log-Analyzer\&theme=tokyonight\&hide_border=true)" width="100%" />
-\</a>
+\<div align="center">
+
+\<a href="[https://github.com/gmalo1998/Spotify-App-AI-Log-Analyzer](https://github.com/gmalo1998/Spotify-App-AI-Log-Analyzer)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=gmalo1998&repo=Spotify-App-AI-Log-Analyzer&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=gmalo1998\&repo=Spotify-App-AI-Log-Analyzer\&theme=tokyonight\&hide_border=true)" width="100%" /> \</a>
+
+\</div>
 
 An end-to-end cloud-native application deployment project demonstrating practical AWS infrastructure automation, containerization, CI/CD, and GitOps implementation.
 
@@ -130,7 +141,7 @@ An end-to-end cloud-native application deployment project demonstrating practica
 
 \<div align="center">
 
-\<a href="https://gmalo1998.github.io/My_Portfolio/">
+\<a href="[https://gmalo1998.github.io/My_Portfolio/](https://gmalo1998.github.io/My_Portfolio/)">
 \<img src="[https://img.shields.io/badge/Personal%20Portfolio-Explore%20My%20Projects-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Personal%20Portfolio-Explore%20My%20Projects-7B2FF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
 \</a>
 
@@ -175,17 +186,11 @@ I'm always interested in connecting with DevOps engineers, Cloud professionals, 
 
 \<div align="center">
 
-\<a href="[https://github.com/gmalo1998](https://github.com/gmalo1998)">
-\<img src="[https://img.shields.io/badge/GitHub-gmalo1998-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-gmalo1998-181717?style=for-the-badge\&logo=github)" />
-\</a>
+\<a href="[https://github.com/gmalo1998](https://github.com/gmalo1998)"> \<img src="[https://img.shields.io/badge/GitHub-gmalo1998-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-gmalo1998-181717?style=for-the-badge\&logo=github)" /> \</a>
 
-\<a href="[https://youtube.com/@TechLabWithGanesh](https://youtube.com/@TechLabWithGanesh)">
-\<img src="[https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0000?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0000?style=for-the-badge\&logo=youtube)" />
-\</a>
+\<a href="[https://youtube.com/@TechLabWithGanesh](https://youtube.com/@TechLabWithGanesh)"> \<img src="[https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0000?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0000?style=for-the-badge\&logo=youtube)" /> \</a>
 
-\<a href="mailto\:malo.ganesh98\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge\&logo=gmail)" />
-\</a>
+\<a href="mailto\:malo.ganesh98\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge\&logo=gmail)" /> \</a>
 
 \<br/>\<br/>
 
