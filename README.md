@@ -1,114 +1,140 @@
-<!-- Upload the generated rope-net banner to your repo as 'banner.png' -->
-<div align="center">
-  <img src="./banner.png" alt="Ganesh - DevOps Engineer Banner" width="100%" />
-  
-  <h1>Hi, I'm Ganesh! 👋</h1>
-  <h3>DevOps Engineer | Cloud & Automation Enthusiast | Creator at TechLab With Ganesh</h3>
-  <p>Architecting scalable infrastructure, automating CI/CD pipelines, and mastering cloud-native observability.</p>
-</div>
+ <div align="center">
 
-<p align="center">
-  <a href="https://youtube.com/@TechLabWithGanesh" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="TechLab With Ganesh"/>
+# 👋 Hi, I'm Ganesh Malo
+
+### DevOps Engineer | AWS Cloud | Kubernetes | CI/CD | GitOps
+
+**Building, automating, and operating cloud-native infrastructure.**
+
+<p>
+  <a href="https://github.com/gmalo1998">
+    <img src="https://img.shields.io/badge/GitHub-gmalo1998-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://youtube.com/@TechLabWithGanesh">
+    <img src="https://img.shields.io/badge/YouTube-TechLab%20With%20Ganesh-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <a href="mailto:malo.ganesh98@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=150&section=header&text=Cloud%20%7C%20Automation%20%7C%20DevOps&fontSize=24&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-## 👨‍💻 About Me & My Work
-
-I specialize in bridging the gap between development and operations. My core focus is on building resilient cloud infrastructure, automating deployments through GitOps, and ensuring high availability via deep system monitoring. 
-
-- 🚀 **Currently deploying:** GitOps workflows with ArgoCD and Helm on Kubernetes.
-- 🛠️ **Deep diving into:** Advanced observability pipelines (Prometheus, Grafana, Loki, OpenTelemetry).
-- 💡 **Advocating for:** Infrastructure as Code (IaC), container security (Trivy), and efficient Linux administration.
-- 🎥 **Community:** I share practical DevOps tutorials, Linux tips, and tech insights on my YouTube channel.
-
----
-
-## 🛠️ Core Technologies & Tools
-
-### ☁️ Cloud & OS
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-</p>
-
-### 🐳 Containerization & Orchestration
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
-</p>
-
-### 🔄 CI/CD & Infrastructure as Code (IaC)
-<p>
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="ArgoCD" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-### 📊 Observability & Security
-<p>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Trivy-17216A?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Trivy" />
-</p>
-
-### 💻 Scripting & Development
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML" />
-</p>
-
----
-
-## 🚀 Featured Projects & Automation
-
-* **[Job Alert Aggregator Pipeline](https://github.com/gmalo1998/job-alert-aggregator)**
-  *Automated serverless pipeline leveraging GitHub Actions cron jobs and Python APIs to scrape, filter, and broadcast active DevOps roles directly to Telegram.*
-  <br> `GitHub Actions` `Python` `Telegram API` `Automation`
-
-* **[Kubernetes GitOps with ArgoCD](https://github.com/gmalo1998/kubernetes-gitops-argo)**
-  *End-to-end declarative continuous delivery setup. Showcases deploying containerized applications, managing secrets, and routing traffic on a local Kind/Docker Desktop cluster.*
-  <br> `Kubernetes` `ArgoCD` `Helm` `Docker Desktop`
-
-* **[Full-Stack Observability Pipeline](https://github.com/gmalo1998/observability-stack)**
-  *Configured a comprehensive monitoring stack capturing system metrics and logs. Utilized PromQL for custom Grafana dashboards and implemented log filtering via grep/tail within Loki.*
-  <br> `Prometheus` `Grafana` `Loki` `Linux Admin`
-
-* **[Container Security & Optimization](https://github.com/gmalo1998/container-security-trivy)**
-  *Implemented multi-stage Docker builds to reduce image footprints and integrated Trivy scanning to identify and patch critical vulnerabilities before deployment.*
-  <br> `Docker` `Trivy` `Security` `Bash`
-
----
-
-## 🏆 Awards, Credentials & Analytics
-
-<div align="center">
-  <!-- Recognition & Awards -->
-  <img src="https://img.shields.io/badge/🥉_Bronze_Award-Received-CD7F32?style=for-the-badge" alt="Bronze Award Received" />
-  <br><br>
-  <!-- Dynamic GitHub Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=gmalo1998&theme=radical&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-  <br><br>
-  <!-- Certification Badges -->
-  <img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900" alt="AWS Solutions Architect" />
-  <img src="https://img.shields.io/badge/CKA-Certified_Kubernetes_Admin-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="CKA" />
-  <img src="https://img.shields.io/badge/HashiCorp-Terraform_Associate-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform Associate" />
 </div>
 
-<br>
+## 👨‍💻 About Me
+
+I'm an IT professional with experience in application support and an SRE-focused approach, currently building deeper expertise in DevOps and Cloud Engineering.
+
+I enjoy working on practical projects involving infrastructure automation, container orchestration, CI/CD pipelines, and GitOps-based deployments.
+
+- ☁️ Working with AWS cloud infrastructure and Terraform.
+- 🚀 Building CI/CD pipelines using GitHub Actions.
+- ☸️ Deploying containerized applications on Kubernetes with Helm and ArgoCD.
+- 🔐 Exploring DevSecOps practices with SonarQube and Trivy.
+- 📊 Working with Prometheus and Grafana for monitoring.
+- 🎥 Sharing practical technology learning through **TechLab With Ganesh**.
+
+## 🛠️ Technology Stack
+
+### ☁️ Cloud & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,terraform,linux,ubuntu" />
+</p>
+
+### 🐳 Containers & Kubernetes
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" />
+</p>
+
+### 🔄 CI/CD & GitOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=github,githubactions,git" />
+</p>
+
+### 📊 Monitoring & Security
+
+<p>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
+<img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white" />
+</p>
+
+### 💻 Scripting & Configuration
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,bash,yaml,json" />
+</p>
+
+## 🚀 Featured Project
+
+### ☸️ Spotify Clone – AWS EKS & GitOps Deployment
+
+<a href="https://github.com/gmalo1998/Spotify-App-AI-Log-Analyzer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gmalo1998&repo=Spotify-App-AI-Log-Analyzer&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+
+A hands-on DevOps project focused on deploying a containerized full-stack application on AWS EKS using infrastructure automation and GitOps practices.
+
+**Key implementation areas:**
+
+- AWS infrastructure provisioning using Terraform.
+- Docker image builds and publishing to Amazon ECR.
+- GitHub Actions CI/CD workflows.
+- Kubernetes deployments using Helm.
+- ArgoCD-based GitOps delivery across DEV, QA, and PROD namespaces.
+- AWS Secrets Manager and External Secrets Operator integration.
+- Application monitoring using Prometheus and Grafana.
+- Image promotion between environments using immutable image tags.
+
+**Technology:** `AWS` `Terraform` `Docker` `EKS` `Kubernetes` `Helm` `ArgoCD` `GitHub Actions` `ECR` `Grafana`
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gmalo1998&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gmalo1998&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<img src="https://streak-stats.demolab.com?user=gmalo1998&theme=tokyonight&hide_border=true&background=0D1117" width="100%" />
+
+</div>
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+</div>
+
+## 🎯 Currently Learning
+
+- Advanced Kubernetes administration.
+- Terraform infrastructure design and state management.
+- Production-ready CI/CD and GitOps workflows.
+- Cloud-native monitoring and observability.
+- DevSecOps automation and container security.
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with DevOps engineers, cloud professionals, and technology enthusiasts.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gmalo1998&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gmalo1998&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
+  <a href="https://github.com/gmalo1998">GitHub</a> •
+  <a href="https://youtube.com/@TechLabWithGanesh">YouTube</a> •
+  <a href="mailto:malo.ganesh98@gmail.com">Email</a>
 </p>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" />
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
